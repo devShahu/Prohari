@@ -1,4 +1,4 @@
-\# 🛡️ BD eCommerce Pro — The Ultimate WooCommerce Plugin for Bangladeshi Sellers
+\# 🛡️ Porhori — The Ultimate WooCommerce Plugin for Bangladeshi Sellers
 
 
 

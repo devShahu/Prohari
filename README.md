@@ -384,7 +384,7 @@ Have questions, feedback, or want to contribute?
 
 \- 🌐 Website: \*coming soon\*
 
-\- 📧 Email: \*your@email.com\*
+\- 📧 Email: \*developershahu@gmail.com\*
 
 
 
